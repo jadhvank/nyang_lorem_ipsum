@@ -1,5 +1,7 @@
 Nyangsum
 
+[English](README.md) | [한국어](README.ko.md)
+
 Korean cat-sound lorem ipsum generator. Produces text composed of “냥/냐옹/나앙/냐아앙 …” variants.
 
 Key properties:
